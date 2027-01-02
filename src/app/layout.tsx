@@ -54,6 +54,11 @@ export const metadata: Metadata = {
     icon: [{ url: "/favicon.ico", sizes: "any" }],
     apple: "/apple-touch-icon.png",
   },
+  verification: {
+    other: {
+      "business-profile-verification": "2EYIiYiX9N0BYIM-FKYdjLiLZBfXGEYRp-h2PNtLAOw",
+    },
+  },
 };
 
 const jsonLd = {
